@@ -1,6 +1,6 @@
 {
     "files.exclude": {
-        "**/*.meta": true,
+        "**/*.meta": true
     },
     "files.associations": {
         "*.asset": "yaml",
@@ -13,6 +13,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Project-Havenarbeider.slnx",
+    "dotnet.defaultSolution": "Project Havenarbeider.slnx",
     "discord.enabled": false
 }

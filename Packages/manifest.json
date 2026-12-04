@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.unity.render-pipelines.universal": "17.6.0",
     "com.meta.xr.mrutilitykit": "207.0.1",
     "com.meta.xr.sdk.audio": "85.0.0",
     "com.meta.xr.sdk.core": "207.0.1",
@@ -48,7 +49,6 @@
     "com.unity.modules.video": "1.0.0",
     "com.unity.modules.wind": "1.0.0",
     "com.unity.modules.xr": "1.0.0",
-    "com.unity.render-pipelines.universal": "17.6.0",
     "com.unity.ugui": "2.6.0",
     "com.unity.xr.management": "4.7.0",
     "com.unity.xr.openxr": "1.18.0"

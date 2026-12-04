@@ -1675,11 +1675,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b023183069df224080314a560e6e1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
-  blockId: 
-  instanceId: 1d97778c-d446-459c-a194-2377a380a8da
+  blockId: 81f55626-5fad-45e9-a1df-184f330da7ba
+  instanceId: 18d112c2-9013-4cd3-ab4d-f1e6726067cc
   version: 1
   installationRoutineCheckpoint:
-    _installationRoutineId: 
+    _installationRoutineId: 2063f481-1b63-4eda-9ee8-a00df98536bc
     _installationVariants: []
 --- !u!1 &284534271
 GameObject:
@@ -2376,7 +2376,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 30268a2f514697f4987d8f0afb518c65, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.126
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 30268a2f514697f4987d8f0afb518c65, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3467,67 +3467,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1099581803}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &546460717
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.808
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.532
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.008
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -2720221069562527839, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 382b3d3235328694c80a3bdd951b4cd6, type: 2}
-    - target: {fileID: 919132149155446097, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
-      propertyPath: m_Name
-      value: lamp
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 5ddec77f033b3f6478147983028be9ad, type: 3}
 --- !u!1 &550639432
 GameObject:
   m_ObjectHideFlags: 0
@@ -5195,7 +5134,6 @@ GameObject:
   m_Component:
   - component: {fileID: 850173797}
   - component: {fileID: 850173796}
-  - component: {fileID: 850173798}
   m_Layer: 0
   m_Name: Directional Light
   m_TagString: Untagged
@@ -5276,42 +5214,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 850173795}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.5052637, y: -0.24550362, z: 0.08195546, w: 0.8232375}
+  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: -240.709, y: 138.93399, z: 166.628}
---- !u!114 &850173798
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 850173795}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
-  m_UsePipelineSettings: 1
-  m_AdditionalLightsShadowResolutionTier: 2
-  m_CustomShadowLayers: 0
-  m_LightCookieSize: {x: 1, y: 1}
-  m_LightCookieOffset: {x: 0, y: 0}
-  m_SoftShadowQuality: 0
-  m_RenderingLayersMask:
-    serializedVersion: 0
-    m_Bits: 1
-  m_ShadowRenderingLayersMask:
-    serializedVersion: 0
-    m_Bits: 1
-  m_Version: 4
-  m_LightLayerMask: 1
-  m_ShadowLayerMask: 1
-  m_RenderingLayers: 1
-  m_ShadowRenderingLayers: 1
+  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
 --- !u!1 &853373263
 GameObject:
   m_ObjectHideFlags: 0
@@ -5969,7 +5878,7 @@ Transform:
   m_GameObject: {fileID: 950067173}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.91, z: -10}
+  m_LocalPosition: {x: 0, y: 1, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6163,83 +6072,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1810819453}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1045570820
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 11.845
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 11.845
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 11.845
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.20063
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -21.47
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -1.7593
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -7951492546318507206, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 6cc9bed63e135c84a87dbbbf6ac1ab17, type: 2}
-    - target: {fileID: -7219116814656758000, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 16acd298176be9643bc69b7206ce3c16, type: 2}
-    - target: {fileID: 919132149155446097, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
-      propertyPath: m_Name
-      value: tank
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 02fa9e7e8f4592e4ea78d2e5f0ed83cf, type: 3}
 --- !u!1001 &1066479882
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6776,17 +6608,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aed62bf3ae2456c408f247f96808ce96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_modelOculusTouchQuestAndRiftSLeftController: {fileID: 0}
-  m_modelOculusTouchQuestAndRiftSRightController: {fileID: 0}
-  m_modelOculusTouchRiftLeftController: {fileID: 0}
-  m_modelOculusTouchRiftRightController: {fileID: 0}
-  m_modelOculusTouchQuest2LeftController: {fileID: 0}
-  m_modelOculusTouchQuest2RightController: {fileID: 0}
-  m_modelMetaTouchProLeftController: {fileID: 0}
-  m_modelMetaTouchProRightController: {fileID: 0}
-  m_modelMetaTouchPlusLeftController: {fileID: 0}
-  m_modelMetaTouchPlusRightController: {fileID: 0}
-  m_controller: 0
+  m_modelOculusTouchQuestAndRiftSLeftController: {fileID: 505526504}
+  m_modelOculusTouchQuestAndRiftSRightController: {fileID: 1563178974}
+  m_modelOculusTouchRiftLeftController: {fileID: 690162202}
+  m_modelOculusTouchRiftRightController: {fileID: 152654741}
+  m_modelOculusTouchQuest2LeftController: {fileID: 898808758}
+  m_modelOculusTouchQuest2RightController: {fileID: 801057656}
+  m_modelMetaTouchProLeftController: {fileID: 1278846620}
+  m_modelMetaTouchProRightController: {fileID: 1268844766}
+  m_modelMetaTouchPlusLeftController: {fileID: 1573519240}
+  m_modelMetaTouchPlusRightController: {fileID: 296026393}
+  m_controller: 1
   m_showState: 1
   showWhenHandsArePoweredByNaturalControllerPoses: 0
   RayHelper: {fileID: 0}
@@ -6802,8 +6634,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b023183069df224080314a560e6e1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
-  blockId: 
-  instanceId: 7d32211c-57f5-4ff5-b67b-eafaf6f4781a
+  blockId: 5817f7c0-f2a5-45f9-a5ca-64264e0166e8
+  instanceId: a6fe63dc-4a4e-433a-ac58-7c40d6627988
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -7173,17 +7005,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aed62bf3ae2456c408f247f96808ce96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_modelOculusTouchQuestAndRiftSLeftController: {fileID: 0}
-  m_modelOculusTouchQuestAndRiftSRightController: {fileID: 0}
-  m_modelOculusTouchRiftLeftController: {fileID: 0}
-  m_modelOculusTouchRiftRightController: {fileID: 0}
-  m_modelOculusTouchQuest2LeftController: {fileID: 0}
-  m_modelOculusTouchQuest2RightController: {fileID: 0}
-  m_modelMetaTouchProLeftController: {fileID: 0}
-  m_modelMetaTouchProRightController: {fileID: 0}
-  m_modelMetaTouchPlusLeftController: {fileID: 0}
-  m_modelMetaTouchPlusRightController: {fileID: 0}
-  m_controller: 0
+  m_modelOculusTouchQuestAndRiftSLeftController: {fileID: 216871653}
+  m_modelOculusTouchQuestAndRiftSRightController: {fileID: 1995491007}
+  m_modelOculusTouchRiftLeftController: {fileID: 550639432}
+  m_modelOculusTouchRiftRightController: {fileID: 111628274}
+  m_modelOculusTouchQuest2LeftController: {fileID: 1708696228}
+  m_modelOculusTouchQuest2RightController: {fileID: 1585524402}
+  m_modelMetaTouchProLeftController: {fileID: 798121194}
+  m_modelMetaTouchProRightController: {fileID: 155705760}
+  m_modelMetaTouchPlusLeftController: {fileID: 1139352634}
+  m_modelMetaTouchPlusRightController: {fileID: 432902236}
+  m_controller: 2
   m_showState: 1
   showWhenHandsArePoweredByNaturalControllerPoses: 0
   RayHelper: {fileID: 0}
@@ -7199,8 +7031,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b023183069df224080314a560e6e1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
-  blockId: 
-  instanceId: 69ec543d-ce0d-463f-ac3d-125cdcb7fea8
+  blockId: 5817f7c0-f2a5-45f9-a5ca-64264e0166e8
+  instanceId: 24065a5c-1433-43c6-b42e-c688768b34c7
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -8073,11 +7905,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1e2cef38338d6af4ca491bf013fd117e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.432
+      value: 0.272
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1e2cef38338d6af4ca491bf013fd117e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.022
+      value: -0.20907
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1e2cef38338d6af4ca491bf013fd117e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10025,12 +9857,12 @@ MonoBehaviour:
   opMode: 1
   resetHmdPoseOnRelease: 1
   resetHmdPoseByMiddleMouseButton: 1
-  activateKeys: 32010000310100001a010000i
+  activateKeys: 3201000031010000i
   activateKeyBindings:
   - <Keyboard>/leftCtrl
   - <Keyboard>/rightCtrl
   - <Keyboard>/f1
-  pitchKeys: 34010000330100001b010000i
+  pitchKeys: 3401000033010000i
   pitchKeyBindings:
   - <Keyboard>/leftAlt
   - <Keyboard>/rightAlt
@@ -10050,13 +9882,13 @@ MonoBehaviour:
   _monoscopic: 0
   _sharpenType: 0
   _disableRecording: 0
-  _enableDynamicResolution: 0
+  _enableDynamicResolution: 1
   minDynamicResolutionScale: 1
   maxDynamicResolutionScale: 1
-  quest2MinDynamicResolutionScale: 1
-  quest2MaxDynamicResolutionScale: 1
-  quest3MinDynamicResolutionScale: 1
-  quest3MaxDynamicResolutionScale: 1
+  quest2MinDynamicResolutionScale: 0.7
+  quest2MaxDynamicResolutionScale: 1.3
+  quest3MinDynamicResolutionScale: 0.7
+  quest3MaxDynamicResolutionScale: 1.6
   minRenderScale: 0.7
   maxRenderScale: 1
   _headPoseRelativeOffsetRotation: {x: 0, y: 0, z: 0}
@@ -10105,7 +9937,7 @@ MonoBehaviour:
   requestBodyTrackingPermissionOnStartup: 0
   requestFaceTrackingPermissionOnStartup: 0
   requestEyeTrackingPermissionOnStartup: 0
-  requestScenePermissionOnStartup: 0
+  requestScenePermissionOnStartup: 1
   requestRecordAudioPermissionOnStartup: 0
   requestPassthroughCameraAccessPermissionOnStartup: 0
   _localDimming: 1
@@ -10151,8 +9983,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b023183069df224080314a560e6e1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
-  blockId: 
-  instanceId: b6edc330-ed23-48c8-9577-69b6599b36c3
+  blockId: e47682b9-c270-40b1-b16d-90b627a5ce1b
+  instanceId: 06588e85-dcb2-4ec8-ae7d-d95caeb91cb1
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -11704,5 +11536,3 @@ SceneRoots:
   - {fileID: 384744783}
   - {fileID: 1066479882}
   - {fileID: 1380791667}
-  - {fileID: 1045570820}
-  - {fileID: 546460717}

@@ -13,6 +13,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Project Havenarbeider.slnx",
+    "dotnet.defaultSolution": "Project-Havenarbeider.slnx",
     "discord.enabled": false
 }

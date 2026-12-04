@@ -2788,16 +2788,7 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
   m_ApiLayers:
-    m_Collection:
-    - m_Json:
-        name: XR_APILAYER_METAX_operator
-        library_path: ./XrApiLayer_METAX_operator.dll
-        api_version: 1.1
-        implementation_version: 1
-        description: API layer that providing agentic interface for OpenXR
-      m_JsonFileName: XrApiLayer_METAX_operator.json
-      m_LibraryArchitecture: 1
-      m_IsEnabled: 1
+    m_Collection: []
 --- !u!114 &4992866011665694093
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3376,40 +3367,40 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: 7071734162285827815}
-  - {fileID: -8550572268162521281}
-  - {fileID: -549496880823416329}
-  - {fileID: -8930819281902609945}
-  - {fileID: -4454647061472598755}
-  - {fileID: -298624964885300741}
-  - {fileID: -8567772502508232743}
-  - {fileID: -6751819106647657911}
-  - {fileID: 7744993708717459780}
-  - {fileID: 1659875114242768809}
-  - {fileID: -3915763070052404613}
-  - {fileID: -8064067875199374389}
-  - {fileID: 8850963773980017497}
-  - {fileID: 1669962553086809909}
-  - {fileID: -1479265476577208875}
-  - {fileID: -5228244543025054285}
-  - {fileID: -952707462291813020}
-  - {fileID: 3637126794118118367}
-  - {fileID: -7140909044250385518}
   - {fileID: 4681546932352459263}
-  - {fileID: -2831257045185891034}
-  - {fileID: -5982768006368625341}
-  - {fileID: 7685222659744810824}
-  - {fileID: 2514355956578788484}
-  - {fileID: 1350524092027323686}
-  - {fileID: -2405921395454974877}
-  - {fileID: -2928425273473060077}
+  - {fileID: -8930819281902609945}
+  - {fileID: -7140909044250385518}
+  - {fileID: 1669962553086809909}
+  - {fileID: 8850963773980017497}
+  - {fileID: 7744993708717459780}
   - {fileID: 3315389448726678518}
-  - {fileID: -6680999635900814067}
-  - {fileID: -5104361221674775427}
-  - {fileID: -4889665920748253123}
-  - {fileID: -8941523316449721497}
   - {fileID: 4484944594344681518}
+  - {fileID: 3637126794118118367}
+  - {fileID: -5982768006368625341}
+  - {fileID: -8941523316449721497}
+  - {fileID: -6751819106647657911}
+  - {fileID: -8567772502508232743}
+  - {fileID: 7685222659744810824}
+  - {fileID: -2831257045185891034}
+  - {fileID: -4889665920748253123}
+  - {fileID: -298624964885300741}
+  - {fileID: -2405921395454974877}
+  - {fileID: 1350524092027323686}
+  - {fileID: -549496880823416329}
+  - {fileID: -5228244543025054285}
+  - {fileID: -1479265476577208875}
+  - {fileID: -8064067875199374389}
+  - {fileID: -3915763070052404613}
   - {fileID: -7778817707511879096}
+  - {fileID: -6680999635900814067}
+  - {fileID: -8550572268162521281}
+  - {fileID: 2514355956578788484}
+  - {fileID: 1659875114242768809}
+  - {fileID: -2928425273473060077}
+  - {fileID: 7071734162285827815}
+  - {fileID: -952707462291813020}
+  - {fileID: -5104361221674775427}
+  - {fileID: -4454647061472598755}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0

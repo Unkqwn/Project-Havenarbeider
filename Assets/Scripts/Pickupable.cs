@@ -8,6 +8,7 @@ public class Pickupable : Interactable
     public UnityEvent onDropped = new UnityEvent();
 
     private Rigidbody body;
+    private Collider boxCollider;
     private bool wasKinematic;
 
     [SerializeField] private string dropPrompt = "Drop (A)";
@@ -15,21 +16,24 @@ public class Pickupable : Interactable
     private void Awake()
     {
         body = GetComponent<Rigidbody>();
+        boxCollider = GetComponent<Collider>();
     }
     public override bool InRange(Transform player)
     {
-        return !pickedUp && body != null && base.InRange(player);
+        bool boxIsAbovePlayer = transform.position.y > player.position.y;
+
+        return !pickedUp && body != null && !boxIsAbovePlayer && base.InRange(player);
     }
 
     public override string GetInteractionPrompt()
     {
         if (pickedUp)
         {
-            return $"Drop {gameObject.name}";
+            return dropPrompt;
         }
         if (body != null)
         {
-            return $"Pick up {gameObject.name}";
+            return "Pick up box (A)";
         }
         return "";
     }
@@ -58,6 +62,7 @@ public class Pickupable : Interactable
 
         wasKinematic = body.isKinematic;
         body.isKinematic = true;
+        boxCollider.enabled = false;
 
         transform.SetParent(holder);
         transform.localPosition = Vector3.zero;
@@ -74,6 +79,7 @@ public class Pickupable : Interactable
         transform.SetParent(null);
         if (body != null)
             body.isKinematic = wasKinematic;
+        boxCollider.enabled = true;
 
         pickedUp = false;
         onDropped.Invoke();

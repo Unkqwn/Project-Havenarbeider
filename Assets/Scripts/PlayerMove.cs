@@ -58,16 +58,17 @@ public class PlayerMove : MonoBehaviour
     {
         if (IsClimbing)
             FinishClimb();
+
+        if (!rb.isKinematic)
+            rb.linearVelocity = Vector3.zero;
     }
 
     private void Move()
     {
         move = OVRInput.Get(OVRInput.Axis2D.PrimaryThumbstick);
-        float moveX = move.x;
-        float moveZ = move.y;
+        float moveX = move.x * playerSpeed;
+        float moveZ = move.y * playerSpeed;
 
-        Debug.Log(moveX);
-
-        rb.linearVelocity = new Vector3(moveX, 0, moveZ) * (Time.deltaTime + playerSpeed);
+        rb.linearVelocity = new Vector3(moveX, rb.linearVelocity.y, moveZ);
     }
 }

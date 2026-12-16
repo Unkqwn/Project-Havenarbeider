@@ -5,6 +5,7 @@ public class PlayerInteraction : MonoBehaviour
 {
     [SerializeField] private Transform holder;
     [SerializeField] private TMP_Text prompt;
+    [SerializeField] private GameObject promptPanel;
 
     private Pickupable heldItem;
     private PlayerMove movement;
@@ -22,6 +23,9 @@ public class PlayerInteraction : MonoBehaviour
         if (prompt != null && prompt.text != message)
             prompt.text = message;
 
+        if (promptPanel != null)
+            promptPanel.SetActive(message != "");
+
         if (target != null && OVRInput.GetDown(OVRInput.RawButton.A))
             target.Interact(gameObject);
     }
@@ -34,6 +38,9 @@ public class PlayerInteraction : MonoBehaviour
         if (heldItem != null && heldItem.pickedUp)
             return heldItem;
 
+        Interactable nearestItem = null;
+        float nearestDistance = Mathf.Infinity;
+
         foreach (Interactable item in Interactable.ActiveItems)
         {
             if (item.transform.IsChildOf(transform) || !item.InRange(transform))
@@ -43,9 +50,14 @@ public class PlayerInteraction : MonoBehaviour
             if (item is Climb && (movement == null || !movement.enabled))
                 continue;
 
-            return item;
+            float distance = Vector3.Distance(transform.position, item.transform.position);
+            if (distance < nearestDistance)
+            {
+                nearestDistance = distance;
+                nearestItem = item;
+            }
         }
-        return null;
+        return nearestItem;
     }
 
     public void Hold(Pickupable item)
@@ -59,5 +71,8 @@ public class PlayerInteraction : MonoBehaviour
     {
         if (prompt != null)
             prompt.text = "";
+
+        if (promptPanel != null)
+            promptPanel.SetActive(false);
     }
 }

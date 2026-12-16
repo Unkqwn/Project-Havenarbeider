@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Manasse/Manasse_Test.unity
+    guid: 6fb0911c91280b545a50eb8fa525bb5c
+  - enabled: 1
     path: Assets/Scenes/Robin/Robin test scene.unity
     guid: 4b7caadbe603c71428337877123c82ed
   m_configObjects:
